@@ -211,6 +211,10 @@
     color: ghostwhite
 }
 
+.afl_oilers_chgname {
+    border-left: ghostwhite 0.1em dashed;
+}
+
 .afl_chargers {
     background-color: #0080C6;
     color: #FFC20E;
@@ -276,4 +280,28 @@
 .nfl_seattle {
     background-color: #002244;
     color: #69BE28;
+}
+
+.nfl_carolina {
+    background-color: #0085CA;
+    color: #101820;
+}
+
+.nfl_carolina_chgname {
+    border-left: #101820 0.1em dashed;
+}
+
+.nfl_jax {
+    background-color: #002C5F;
+    color: #D7A22A
+}
+
+.nfl_ravens {
+    background-color: #241773;
+    color: #9E7C0C;
+}
+
+.nfl_houston {
+    background-color: #4B92DB;
+    color: #A71930
 }
