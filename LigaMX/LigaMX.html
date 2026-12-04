@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="CONTENT-TYPE" content="text/html; charset=utf-8">
+    <title>Liga MX - Timeline</title>
+    <link rel="stylesheet" href="../sports_tl.css">
+    <link rel="stylesheet" type="text/css" href="./LigaMX.css">
+</head>
+
+<body>
+    <header class="page-header">
+        <h1 class="title-header">Línea de tiempo equipos LigaMX</h1>
+    </header>
+
+    <main class="main-wrapper">
+        <div class="timeline-wrapper" id="wrapper-sports">
+            <h2 class="league-title league-title-pos">1922 - Presente</h2>
+            <div class="timeline" id="timeline-sports">
+                <div class="cont-tabla fix-tablehead cont-tabla-nba">
+                    <table class="table_timeline" id="table_timeline">
+                        <thead>
+                            <tr>
+                                <td class="caja_top" colspan="2">&nbsp;</td>
+                                <td class="caja_top zona_merge" colspan="18">Primera Fuerza</td>
+                                <td class="caja_top zona_merge" colspan="24">Liga Mayor</td>
+                                <td class="caja_top zona_merge" colspan="4">Liga Mayor (Profesional)</td>
+                                <!-- <td class="caja_top zona_merge" colspan="25">Fusión con AFL-3</td>
+                                <td class="caja_top" colspan="31">&nbsp;</td> -->
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td class="caja_bottom" colspan="2">&nbsp;</td>
+                                <td class="caja_bottom zona_merge" colspan="18">Primera Fuerza</td>
+                                <td class="caja_bottom zona_merge" colspan="24">Liga Mayor</td>
+                                <td class="caja_bottom zona_merge" colspan="4">Liga Mayor (Profesional)</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="notes-wrapper">
+            <div class="note-container">
+                <p class="note-row"><span class="note-key">★</span> - Campeón de torneo</p>
+                <p class="note-row"><span class="note-key">◆</span> - Campeón de copa</p>
+            </div>
+            <div class="note-container">
+                <p class="note-row">
+                    <span class="note-key">A.D.O.</span> - Asociación Deportiva Orizabeña
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <script type="module">
+        import { initLigaMXTableYears, initLigaMXTableData } from './LigaMX.js';
+        initLigaMXTableYears();
+        const stageRows = initLigaMXTableData();
+        const tbody = document.querySelector('#table_timeline tbody');
+        stageRows.forEach((r) => tbody.appendChild(r));
+    </script>
+</body>
+
+</html>

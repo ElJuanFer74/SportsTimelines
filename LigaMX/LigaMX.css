@@ -1,0 +1,193 @@
+/* Tablas */
+.cont-tabla-nba {
+    height: 64vh;
+}
+
+/* Colores */
+.fila1 {
+    background-color: #9bf09b;
+}
+
+.fila2 {
+    background-color: #82d682;
+}
+
+.top1 {
+    border-top: solid #9bf09b 0.3em;
+}
+
+.top2 {
+    border-top: solid #82d682 0.3em;
+}
+
+.invisible {
+    background-color: CadetBlue;
+    color: CadetBlue;
+}
+
+.noLiga {
+    background-color: silver;
+    color: black;
+    text-align: right;
+    padding-right: 0.4em;
+}
+
+.noLiga_chgname {
+    border-left: black 0.1em dashed;
+}
+
+/* Colores equipos */
+.lmx_america {
+    color: yellow;
+    background-color: blue
+}
+
+.lmx_america_chgname {
+    border-left: yellow 0.1em dashed;
+}
+
+.lmx_asturias {
+    background-color: steelblue;
+    color: lightskyblue
+}
+
+.lmx_mexico {
+    background-color: darkkhaki;
+    color: black;
+}
+
+.lmx_germania {
+    background-color: darkslategray;
+    color: wheat
+}
+
+.lmx_marte {
+    background-color: darkolivegreen;
+    color: lightgreen;
+}
+
+.lmx_marte_chgname {
+    border-left: lightgreen 0.1em dashed;
+}
+
+.lmx_lyf {
+    background-color: peru;
+    color: maroon;
+}
+
+.lmx_necaxa {
+    background-color: red;
+    color: whitesmoke
+}
+
+.lmx_necaxa_changename {
+    border-left: whitesmoke 0.1em dashed;
+}
+
+.lmx_tranvias {
+    background-color: mediumvioletred;
+    color: aqua;
+}
+
+.lmx_espana {
+    background-color: darkslategray;
+    color: goldenrod
+}
+
+.lmx_aurrera {
+    background-color: darkgreen;
+    color: burlywood
+}
+
+.lmx_reforma {
+    color: brown;
+    background-color: plum
+}
+
+.lmx_atlante {
+    color: crimson;
+    background-color: darkslateblue
+}
+
+.lmx_atlante_changename {
+    border-left: crimson 0.1em dashed;
+}
+
+
+.lmx_veracruz {
+    background-color: crimson;
+    color: aqua;
+}
+
+.lmx_leones {
+    background-color: coral;
+    color: forestgreen
+}
+
+.lmx_euzkadi {
+    background-color: lawngreen;
+    color: red;
+}
+
+.lmx_moctezuma {
+    background-color: steelblue;
+    color: white
+}
+
+.lmx_seljalisco {
+    background-color: royalblue;
+    color: burlywood
+}
+
+.lmx_atlas {
+    background-color: black;
+    color: crimson
+}
+
+.lmx_chivas {
+    background-color: white;
+    color: red
+}
+
+.lmx_ado {
+    background-color: purple;
+    color: beige
+}
+
+.lmx_oro {
+    background-color: gold;
+    color: white;
+}
+
+.lmx_oro_changename {
+    border-left: white 0.1em dashed;
+}
+
+.lmx_leon {
+    background-color: green;
+    color: white;
+}
+
+.lmx_leon_changename {
+    border-left: white 0.1em dashed;
+}
+
+.lmx_puebla {
+    background-color: snow;
+    color: cornflowerblue;
+}
+
+.lmx_monterrey {
+    background-color: navy;
+    color: ghostwhite;
+}
+
+.lmx_sebas {
+    background-color: yellowgreen;
+    color: lightyellow;
+}
+
+.lmx_tampico {
+    background-color: paleturquoise;
+    color: black;
+}
