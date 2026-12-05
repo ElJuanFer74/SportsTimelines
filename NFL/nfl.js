@@ -79,28 +79,21 @@ export function initNflTableData() {
             className: 'nfl_colts top2',
             classNameInf: 'nfl_colts',
             etapas: [
-                {
-                    superior: [{ className: 'nfl_brooklyn', texto: 'Brooklyn Dodgers', cols: 12 }],
-                    inferior: [{ className: 'fila1 top1', cols: 12 }]
-                },
+                { superior: [{ className: 'fila1 top2', cols: 13, rows: 2 }] },
                 {
                     superior: [
-                        { className: 'nfl_brooklyn', cols: 1 },
                         {
-                            className: 'nfl_brooklyn nfl_brooklyn_chgname',
-                            texto: 'Brooklyn Tigers', cols: 1
+                            className: 'nfl_yanks top2',
+                            texto: 'Boston Yanks',
+                            cols: 1, rows: 2
                         }
-                    ],
-                    inferior: [
-                        { className: 'fila1 top1' },
-                        { className: 'nfl_yanks top1', texto: 'Boston Yanks', cols: 1 }
                     ]
                 },
                 {
                     superior: [{
                         className: 'nfl_yanks nfl_yanks_chgname center-vert',
                         texto: 'The Yanks',
-                        rows: 2
+                        cols: 1, rows: 3
                     }]
                 },
                 {
@@ -171,6 +164,148 @@ export function initNflTableData() {
                 },
                 { superior: [{ texto: 'Indianapolis Colts', cols: 9, rows: 2 }] },
                 { superior: [{ texto: 'Indianapolis Colts', cols: 6, rows: 2 }] },
+            ]
+        },
+        {
+            className: 'fila1 top1',
+            // classNameInf: 'nfl_colts',
+            etapas: [
+                {
+                    superior: [{ className: 'nfl_brooklyn', texto: 'Brooklyn Dodgers', cols: 13 }],
+                },
+                {
+                    superior: [
+                        // { className: 'nfl_brooklyn', cols: 1 },
+                        {
+                            className: 'nfl_brooklyn nfl_brooklyn_chgname',
+                            texto: 'Brooklyn Tigers', cols: 1
+                        }
+                    ],
+                },
+                {
+                    superior: [{
+                        className: 'noLiga',
+                        texto: 'New York Yankees (AAFC)',
+                        cols: 3
+                    }]
+                },
+                {
+                    superior: [{
+                        className: 'noLiga noLiga_chgname',
+                        texto: 'Brooklyn-NY Yankees (AAFC)',
+                        cols: 1
+                    }]
+                },
+                { veces: 3, superior: [{ cols: 24 }] },
+                { superior: [{ cols: 4 }] }
+            ]
+        },
+        {
+            className: 'nfl_colts top2',
+            //     classNameInf: 'nfl_colts',
+            etapas: [
+                //         {
+                //             superior: [{ className: 'nfl_brooklyn', texto: 'Brooklyn Dodgers', cols: 12 }],
+                //             inferior: [{ className: 'fila1 top1', cols: 12 }]
+                //         },
+                //         {
+                //             superior: [
+                //                 { className: 'nfl_brooklyn', cols: 1 },
+                //                 {
+                //                     className: 'nfl_brooklyn nfl_brooklyn_chgname',
+                //                     texto: 'Brooklyn Tigers', cols: 1
+                //                 }
+                //             ],
+                //             inferior: [
+                //                 { className: 'fila1 top1' },
+                //                 { className: 'nfl_yanks top1', texto: 'Boston Yanks', cols: 1 }
+                //             ]
+                //         },
+                //         {
+                //             superior: [{
+                //                 className: 'nfl_yanks nfl_yanks_chgname center-vert',
+                //                 texto: 'The Yanks',
+                //                 rows: 2
+                //             }]
+                //         },
+                //         {
+                //             superior: [{
+                //                 className: 'noLiga',
+                //                 texto: 'New York Yankees (AAFC)',
+                //                 cols: 3
+                //             }],
+                //             inferior: [{
+                //                 className: 'nfl_yanks nfl_yanks_chgname',
+                //                 texto: 'Boston Yanks',
+                //                 cols: 3
+                //             }]
+                //         },
+                //         {
+                //             superior: [{
+                //                 className: 'noLiga noLiga_chgname',
+                //                 texto: 'Brooklyn-NY Yankees (AAFC)',
+                //                 cols: 1
+                //             }],
+                //             inferior: [{
+                //                 className: 'nfl_bulldogs',
+                //                 texto: 'New York Bulldogs',
+                //                 cols: 1
+                //             }]
+                //         },
+                //         {
+                //             superior: [
+                //                 {
+                //                     className: 'nfl_bulldogs nfl_bulldogs_chgname',
+                //                     texto: 'New York Yanks',
+                //                     cols: 2, rows: 2
+                //                 },
+                //             ]
+                //         },
+                //         {
+                //             superior: [{
+                //                 className: 'nfl_texans',
+                //                 texto: 'Dallas Texans',
+                //                 cols: 1, rows: 2
+                //             }]
+                //         },
+                /* {
+                    superior: [
+                        { cols: 5 },
+                        { texto: '★' },
+                        { texto: '★' },
+                        { cols: 5 }
+                    ],
+                    inferior: [{ texto: 'Baltimore Colts', cols: 12 }]
+                },
+                {
+                    superior: [
+                        { cols: 3 },
+                        { texto: '◆' },
+                        { cols: 1 },
+                        { texto: '★' },
+                        { cols: 1 }
+                    ],
+                    inferior: [{ texto: 'Baltimore Colts', cols: 7 }]
+                },
+                { veces: 2, superior: [{ texto: 'Baltimore Colts', cols: 6, rows: 2 }] },
+                {
+                    superior: [{
+                        className: 'nfl_colts_chgname',
+                        texto: 'Indianapolis Colts',
+                        cols: 8, rows: 2
+                    }]
+                },
+                { superior: [{ texto: 'Indianapolis Colts', cols: 9, rows: 2 }] },
+                {
+                    superior: [
+                        { cols: 5 },
+                        { texto: '★' },
+                        { cols: 4 }
+                    ],
+                    inferior: [{ texto: 'Indianapolis Colts', cols: 10 }]
+                },
+                { superior: [{ texto: 'Indianapolis Colts', cols: 9, rows: 2 }] },
+                { superior: [{ texto: 'Indianapolis Colts', cols: 6, rows: 2 }] }, */
             ]
         },
         {
