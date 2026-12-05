@@ -64,6 +64,10 @@
     color: #007A33;
 }
 
+.nfl_brooklyn_chgname {
+    border-left: #007A33 0.1em dashed;
+}
+
 .nfl_bears {
     color: beige;
     background-color: maroon;

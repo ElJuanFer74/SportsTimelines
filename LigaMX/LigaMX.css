@@ -28,12 +28,23 @@
 .noLiga {
     background-color: silver;
     color: black;
+    /* text-align: right; */
+    padding-right: 0.4em;
+}
+
+.noLiga_right {
+    background-color: silver;
+    color: black;
     text-align: right;
     padding-right: 0.4em;
 }
 
 .noLiga_chgname {
     border-left: black 0.1em dashed;
+}
+
+.noLiga_top {
+    border-top: silver 0.3em solid;
 }
 
 /* Colores equipos */
@@ -117,6 +128,10 @@
 .lmx_veracruz {
     background-color: crimson;
     color: aqua;
+}
+
+.lmx_veracruz_top {
+    border-top: crimson 0.3em solid;
 }
 
 .lmx_leones {

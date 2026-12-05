@@ -84,7 +84,13 @@ export function initNflTableData() {
                     inferior: [{ className: 'fila1 top1', cols: 12 }]
                 },
                 {
-                    superior: [{ className: 'nfl_brooklyn', cols: 2 }],
+                    superior: [
+                        { className: 'nfl_brooklyn', cols: 1 },
+                        {
+                            className: 'nfl_brooklyn nfl_brooklyn_chgname',
+                            texto: 'Brooklyn Tigers', cols: 1
+                        }
+                    ],
                     inferior: [
                         { className: 'fila1 top1' },
                         { className: 'nfl_yanks top1', texto: 'Boston Yanks', cols: 1 }

@@ -12,7 +12,7 @@ import { createYearHeaderRow, createStageRows } from '../sports_tl.js';
 export function initLigaMXTableYears() {
   return createYearHeaderRow([
     { startYear: "Previo", endYear: "Previo" },
-    { startYear: 1922, endYear: 1945, columns: 2 },
+    { startYear: 1922, endYear: 1946, columns: 2 },
   ]);
 }
 
@@ -65,7 +65,7 @@ export function initLigaMXTableData() {
           superior: [{
             className: 'lmx_america_chgname',
             texto: 'Cremas de América (Cd. de México)',
-            cols: 6, rows: 2
+            cols: 8, rows: 2
           }]
         },
       ]
@@ -135,7 +135,7 @@ export function initLigaMXTableData() {
         },
         {
           superior: [
-            { texto: 'Asturias (Cd. de México)', cols: 2, rows: 2 }
+            { texto: 'Asturias (Cd. de México)', cols: 4, rows: 2 }
           ]
         }
       ]
@@ -151,7 +151,8 @@ export function initLigaMXTableData() {
             cols: 8
           }]
         },
-        { superior: [{ cols: 4 }] },
+        { superior: [{ className: 'fila1', cols: 2 }] },
+        { superior: [{ className: 'fila1 linea_div', cols: 2 }] },
         {
           superior: [{
             className: 'lmx_mexico',
@@ -159,7 +160,8 @@ export function initLigaMXTableData() {
             cols: 6
           }]
         },
-        { superior: [{ cols: 20 }] },
+        { superior: [{ cols: 16 }] },
+        { superior: [{ className: 'linea_div', cols: 6 }] },
       ]
     },
     {
@@ -182,7 +184,8 @@ export function initLigaMXTableData() {
             cols: 4
           }]
         },
-        { superior: [{ cols: 24 }] },
+        { superior: [{ cols: 20 }] },
+        { superior: [{ className: 'linea_div', cols: 6 }] },
       ]
     },
     {
@@ -193,15 +196,25 @@ export function initLigaMXTableData() {
         {
           superior: [{
             className: 'lmx_marte',
-            texto: 'Guerra y Marina (Cd. de México)',
-            cols: 2, rows: 2
+            texto: 'Guerra y Marina',
+            cols: 2
+          }],
+          inferior: [{
+            className: 'lmx_marte',
+            texto: '(Cd. de México)',
+            cols: 2
           }]
         },
         {
           superior: [{
             className: 'lmx_marte lmx_marte_chgname',
-            texto: 'Son-Sin (Cd. de México)',
-            cols: 2, rows: 2
+            texto: 'Son-Sin',
+            cols: 2
+          }],
+          inferior: [{
+            className: 'lmx_marte lmx_marte_chgname',
+            texto: '(Cd. de México)',
+            cols: 2
           }]
         },
         { superior: [{ cols: 8, rows: 2 }] },
@@ -250,6 +263,13 @@ export function initLigaMXTableData() {
               texto: 'Marte (Cd. de México)', cols: 8
             }]
         },
+        {
+          superior: [{
+            className: 'lmx_marte',
+            texto: 'Marte (Cd. de México)',
+            cols: 2, rows: 2
+          }]
+        },
       ]
     },
     {
@@ -288,20 +308,29 @@ export function initLigaMXTableData() {
             { className: 'lmx_necaxa_changename', texto: '◆', cols: 2 },
             { texto: '★', cols: 2 },
             { texto: '★', cols: 2 },
-            { cols: 4 },
+            { cols: 2 },
           ],
           inferior: [{
             className: 'lmx_necaxa_changename',
             texto: 'Electricistas de Necaxa (Cd. de México)',
-            cols: 10
+            cols: 8
           }]
         },
         {
           superior: [{
             texto: 'Electricistas de Necaxa (Cd. de México)',
-            cols: 10, rows: 2
+            cols: 8, rows: 2
           }]
+        },
+        {
+          superior: [{ className: 'noLiga', texto: 'Liga Menor', cols: 6, rows: 2 }]
         }
+        // {
+        //   superior: [{
+        //     texto: 'Electricistas de Necaxa (Cd. de México)',
+        //     cols: 2, rows: 2
+        //   }]
+        // }
       ]
     },
     {
@@ -333,7 +362,8 @@ export function initLigaMXTableData() {
             }
           ]
         },
-        { superior: [{ className: 'fila1', cols: 4, rows: 2 }] },
+        { superior: [{ className: 'fila1', cols: 2, rows: 2 }] },
+        { superior: [{ className: 'fila1 linea_div', cols: 2, rows: 2 }] },
         {
           superior: [{
             texto: 'RC España (Cd. de México)',
@@ -369,11 +399,12 @@ export function initLigaMXTableData() {
             { cols: 2 },
             { texto: '◆', cols: 2 },
             { texto: '★', cols: 2 },
+            { cols: 2 }
           ],
           inferior: [
             {
               texto: 'RC España (Cd. de México)',
-              cols: 6
+              cols: 8
             }]
         }
       ]
@@ -391,7 +422,9 @@ export function initLigaMXTableData() {
             cols: 6
           }]
         },
-        { superior: [{ cols: 32 }] },
+        { superior: [{ cols: 4 }] },
+        { superior: [{ className: 'linea_div', cols: 24 }] },
+        { superior: [{ className: 'linea_div', cols: 6 }] },
       ]
     },
     {
@@ -406,7 +439,9 @@ export function initLigaMXTableData() {
             cols: 2
           }]
         },
-        { superior: [{ cols: 42 }] },
+        { superior: [{ cols: 14 }] },
+        { superior: [{ className: 'linea_div', cols: 24 }] },
+        { superior: [{ className: 'linea_div', cols: 6 }] },
       ]
     },
     {
@@ -451,11 +486,11 @@ export function initLigaMXTableData() {
         },
         {
           superior: [
-            { cols: 2 }
+            { cols: 4 }
           ],
           inferior: [{
             texto: 'Potros de Hierro del Atlante (Cd. de México)',
-            cols: 2
+            cols: 4
           }],
         },
       ]
@@ -471,7 +506,8 @@ export function initLigaMXTableData() {
             cols: 4
           }]
         },
-        { superior: [{ cols: 24 }] },
+        { superior: [{ cols: 20 }] },
+        { superior: [{ className: 'linea_div', cols: 6 }] },
       ]
     },
     {
@@ -481,28 +517,32 @@ export function initLigaMXTableData() {
           superior: [{
             className: 'noLiga',
             texto: 'Liga Veracruzana',
-            cols: 20
+            cols: 20, rows: 2
           }]
         },
         {
           superior: [{
             className: 'lmx_veracruz',
             texto: 'Veracruz Sporting Club',
-            cols: 4
+            cols: 4, rows: 2
           }]
         },
         {
           superior: [{
             className: 'noLiga',
             texto: 'Liga Veracruzana',
-            cols: 20
+            cols: 20, rows: 2
           }]
         },
         {
-          superior: [{
-            className: 'lmx_veracruz',
+          superior: [
+            { className: 'lmx_veracruz', cols: 4 },
+            { className: 'lmx_veracruz', texto: '★', cols: 2 },
+          ],
+          inferior: [{
+            className: 'lmx_veracruz lmx_veracruz_top',
             texto: 'Tiburones Rojos del Veracruz',
-            cols: 4, rows: 2
+            cols: 6, rows: 3
           }]
         }
       ]
@@ -513,8 +553,14 @@ export function initLigaMXTableData() {
         {
           superior: [
             {
-              className: 'noLiga',
-              texto: 'Iberia de Córdoba / España de Veracruz (Liga Veracruzana)',
+              className: 'noLiga_right',
+              texto: 'Iberia (Córdoba) / España (Veracruz)',
+              cols: 44
+            }],
+          inferior: [
+            {
+              className: 'noLiga_right noLiga_top',
+              texto: '(Liga Veracruzana)',
               cols: 44
             }]
         }
@@ -523,7 +569,8 @@ export function initLigaMXTableData() {
     {
       className: 'fila2 top2',
       etapas: [
-        { superior: [{ cols: 34 }] },
+        { superior: [{ cols: 20 }] },
+        { superior: [{ className: 'linea_div', cols: 14 }] },
         {
           superior: [{
             className: 'lmx_euzkadi',
@@ -531,7 +578,8 @@ export function initLigaMXTableData() {
             cols: 2
           }]
         },
-        { superior: [{ cols: 12 }] },
+        { superior: [{ cols: 8 }] },
+        { superior: [{ className: 'linea_div', cols: 6 }] },
       ]
     },
     {
@@ -558,64 +606,97 @@ export function initLigaMXTableData() {
             cols: 10
           }]
         },
+        {
+          superior: [{
+            className: 'lmx_moctezuma',
+            texto: 'Moctezuma (Orizaba)',
+            cols: 2, rows: 2
+          }]
+        }
         // { superior: [{ cols: 4 }] },
       ]
     },
     {
       className: 'lmx_atlas top2',
+      classNameInf: 'lmx_atlas',
       etapas: [
         {
           superior: [
             {
               className: 'noLiga',
-              texto: 'Atlas (Liga Occidental)',
+              texto: 'Atlas',
               cols: 38
             }],
+          inferior: [
+            {
+              className: 'noLiga noLiga_top',
+              texto: '(Liga Occidental)',
+              cols: 38
+            }
+          ]
         },
         {
           superior: [{
             className: 'lmx_seljalisco',
             texto: 'Selección Jalisco (Guadalajara)',
-            cols: 6, rows: 3
+            cols: 6, rows: 6
           }]
         },
         {
           superior: [
-            { texto: 'Zorros de Atlas (Guadalajara)', cols: 4 }]
+            { cols: 4 },
+            { texto: '◆', cols: 2 },
+          ],
+          inferior: [
+            { texto: 'Zorros de Atlas (Guadalajara)', cols: 6 }]
         },
       ]
     },
     {
       className: 'lmx_chivas top1',
+      classNameInf: 'lmx_chivas',
       etapas: [
         {
           superior: [
             {
               className: 'noLiga',
-              texto: 'Guadalajara (Liga Occidental)',
+              texto: 'Guadalajara',
+              cols: 38
+            }],
+          inferior: [
+            {
+              className: 'noLiga noLiga_top',
+              texto: '(Liga Occidental)',
               cols: 38
             }],
         },
         {
           superior: [
-            { texto: ' Chivas Rayadas de Guadalajara', cols: 4 }]
+            { texto: 'Chivas Rayadas de Guadalajara', cols: 6, rows: 2 }]
         },
       ]
     },
     {
       className: 'lmx_oro top2',
+      classNameInf: 'lmx_oro',
       etapas: [
-        { superior: [{ className: 'fila1', cols: 4 }] },
+        { superior: [{ className: 'fila2', cols: 4, rows: 2 }] },
         {
           superior: [
             {
               className: 'noLiga',
-              texto: 'Oro (Liga Occidental)',
+              texto: 'Oro',
+              cols: 34
+            }],
+          inferior: [
+            {
+              className: 'noLiga noLiga_top',
+              texto: '(Liga Occidental)',
               cols: 34
             }],
         },
-        { superior: [{ className: 'fila2', cols: 2 }] },
-        { superior: [{ texto: 'Oro (Guadalajara)', cols: 2 }] },
+        { superior: [{ className: 'fila2', cols: 2, rows: 2 }] },
+        { superior: [{ texto: 'Oro (Guadalajara)', cols: 4, rows: 2 }] },
       ]
     },
     {
@@ -630,7 +711,7 @@ export function initLigaMXTableData() {
               cols: 16
             }],
         },
-        { superior: [{ className: 'lmx_ado', texto: 'A.D.O. (Orizaba)', cols: 4 }] },
+        { superior: [{ className: 'lmx_ado', texto: 'A.D.O. (Orizaba)', cols: 6 }] },
       ]
     },
     {
@@ -640,13 +721,19 @@ export function initLigaMXTableData() {
           superior: [
             {
               className: 'noLiga',
-              texto: 'Unión de Curtidores (León) (Ligas regionales Guanajuato)',
+              texto: 'Unión de Curtidores (León)',
+              cols: 46
+            }],
+          inferior: [
+            {
+              className: 'noLiga noLiga_top',
+              texto: '(Ligas regionales Guanajuato)',
               cols: 46
             }],
         },
         {
           superior: [
-            { texto: 'Unión-León', cols: 2, rows: 2 }]
+            { texto: 'Unión-León', cols: 4, rows: 3 }]
         },
       ]
     },
@@ -668,10 +755,47 @@ export function initLigaMXTableData() {
         {
           superior: [
             { className: 'lmx_puebla', texto: '◆', cols: 2 },
+            { className: 'lmx_puebla', cols: 2 }
           ],
           inferior: [{
             className: 'lmx_puebla',
             texto: 'Puebla',
+            cols: 4
+          }]
+        },
+        // { superior: [{ cols: 4 }] },
+      ]
+    },
+    {
+      className: 'lmx_monterrey top1',
+      // classNameInf: 'lmx_monterrey',
+      etapas: [
+        { superior: [{ className: 'fila1 top1', cols: 48 }] },
+        { superior: [{ texto: 'Monterrey', cols: 2 }] }
+      ]
+    },
+    {
+      className: 'fila2 top2',
+      etapas: [
+        { superior: [{ cols: 48 }] },
+        {
+          superior: [{
+            className: 'lmx_sebas',
+            texto: 'San Sebastián (León)',
+            cols: 2
+          }]
+        }
+      ]
+    },
+    {
+      className: 'fila1 top1',
+      // classNameInf: 'fila1',
+      etapas: [
+        { superior: [{ cols: 48 }] },
+        {
+          superior: [{
+            className: 'lmx_tampico',
+            texto: 'Jaibos de Tampico',
             cols: 2
           }]
         },
