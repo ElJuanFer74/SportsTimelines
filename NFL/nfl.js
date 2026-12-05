@@ -168,14 +168,12 @@ export function initNflTableData() {
         },
         {
             className: 'fila1 top1',
-            // classNameInf: 'nfl_colts',
             etapas: [
                 {
                     superior: [{ className: 'nfl_brooklyn', texto: 'Brooklyn Dodgers', cols: 13 }],
                 },
                 {
                     superior: [
-                        // { className: 'nfl_brooklyn', cols: 1 },
                         {
                             className: 'nfl_brooklyn nfl_brooklyn_chgname',
                             texto: 'Brooklyn Tigers', cols: 1
@@ -198,114 +196,6 @@ export function initNflTableData() {
                 },
                 { veces: 3, superior: [{ cols: 24 }] },
                 { superior: [{ cols: 4 }] }
-            ]
-        },
-        {
-            className: 'nfl_colts top2',
-            //     classNameInf: 'nfl_colts',
-            etapas: [
-                //         {
-                //             superior: [{ className: 'nfl_brooklyn', texto: 'Brooklyn Dodgers', cols: 12 }],
-                //             inferior: [{ className: 'fila1 top1', cols: 12 }]
-                //         },
-                //         {
-                //             superior: [
-                //                 { className: 'nfl_brooklyn', cols: 1 },
-                //                 {
-                //                     className: 'nfl_brooklyn nfl_brooklyn_chgname',
-                //                     texto: 'Brooklyn Tigers', cols: 1
-                //                 }
-                //             ],
-                //             inferior: [
-                //                 { className: 'fila1 top1' },
-                //                 { className: 'nfl_yanks top1', texto: 'Boston Yanks', cols: 1 }
-                //             ]
-                //         },
-                //         {
-                //             superior: [{
-                //                 className: 'nfl_yanks nfl_yanks_chgname center-vert',
-                //                 texto: 'The Yanks',
-                //                 rows: 2
-                //             }]
-                //         },
-                //         {
-                //             superior: [{
-                //                 className: 'noLiga',
-                //                 texto: 'New York Yankees (AAFC)',
-                //                 cols: 3
-                //             }],
-                //             inferior: [{
-                //                 className: 'nfl_yanks nfl_yanks_chgname',
-                //                 texto: 'Boston Yanks',
-                //                 cols: 3
-                //             }]
-                //         },
-                //         {
-                //             superior: [{
-                //                 className: 'noLiga noLiga_chgname',
-                //                 texto: 'Brooklyn-NY Yankees (AAFC)',
-                //                 cols: 1
-                //             }],
-                //             inferior: [{
-                //                 className: 'nfl_bulldogs',
-                //                 texto: 'New York Bulldogs',
-                //                 cols: 1
-                //             }]
-                //         },
-                //         {
-                //             superior: [
-                //                 {
-                //                     className: 'nfl_bulldogs nfl_bulldogs_chgname',
-                //                     texto: 'New York Yanks',
-                //                     cols: 2, rows: 2
-                //                 },
-                //             ]
-                //         },
-                //         {
-                //             superior: [{
-                //                 className: 'nfl_texans',
-                //                 texto: 'Dallas Texans',
-                //                 cols: 1, rows: 2
-                //             }]
-                //         },
-                /* {
-                    superior: [
-                        { cols: 5 },
-                        { texto: '★' },
-                        { texto: '★' },
-                        { cols: 5 }
-                    ],
-                    inferior: [{ texto: 'Baltimore Colts', cols: 12 }]
-                },
-                {
-                    superior: [
-                        { cols: 3 },
-                        { texto: '◆' },
-                        { cols: 1 },
-                        { texto: '★' },
-                        { cols: 1 }
-                    ],
-                    inferior: [{ texto: 'Baltimore Colts', cols: 7 }]
-                },
-                { veces: 2, superior: [{ texto: 'Baltimore Colts', cols: 6, rows: 2 }] },
-                {
-                    superior: [{
-                        className: 'nfl_colts_chgname',
-                        texto: 'Indianapolis Colts',
-                        cols: 8, rows: 2
-                    }]
-                },
-                { superior: [{ texto: 'Indianapolis Colts', cols: 9, rows: 2 }] },
-                {
-                    superior: [
-                        { cols: 5 },
-                        { texto: '★' },
-                        { cols: 4 }
-                    ],
-                    inferior: [{ texto: 'Indianapolis Colts', cols: 10 }]
-                },
-                { superior: [{ texto: 'Indianapolis Colts', cols: 9, rows: 2 }] },
-                { superior: [{ texto: 'Indianapolis Colts', cols: 6, rows: 2 }] }, */
             ]
         },
         {
@@ -677,10 +567,10 @@ export function initNflTableData() {
                     ],
                     inferior: [{
                         texto: 'Los Angeles Rams',
-                        cols: 5
+                        cols: 5, rows: 2
                     }]
                 },
-                { veces: 5, superior: [{ texto: 'Los Angeles Rams', cols: 8, rows: 2 }] },
+                { veces: 5, superior: [{ texto: 'Los Angeles Rams', cols: 8, rows: 3 }] },
                 {
                     superior: [
                         { className: 'nfl_rams_chgname', cols: 4 },
@@ -690,11 +580,10 @@ export function initNflTableData() {
                     inferior: [{
                         className: 'nfl_rams_chgname',
                         texto: 'St. Louis Rams',
-                        cols: 7
+                        cols: 7, rows: 2
                     }]
                 },
-                { veces: 2, superior: [{ texto: 'St. Louis Rams', cols: 7, rows: 2 }] },
-                // { superior: [{ texto: 'St. Louis Rams', cols: 6, rows: 2 }] },
+                { veces: 2, superior: [{ texto: 'St. Louis Rams', cols: 7, rows: 3 }] },
                 {
                     superior: [
                         { className: 'nfl_rams_chgname', cols: 5 },
@@ -704,7 +593,7 @@ export function initNflTableData() {
                     inferior: [{
                         className: 'nfl_rams_chgname',
                         texto: 'Los Angeles Rams',
-                        cols: 10
+                        cols: 10, rows: 2
                     }]
                 },
             ]
@@ -713,6 +602,13 @@ export function initNflTableData() {
             className: 'fila1',
             etapas: [
                 { superior: [{ className: 'prev_liga text-right', texto: 'AAFC', cols: 15 }] },
+                { superior: [{ className: 'aafc_la top1', texto: 'Los Angeles Dons', cols: 4 }] },
+            ]
+        },
+        {
+            className: 'fila2',
+            etapas: [
+                { superior: [{ cols: 15 }] },
                 { superior: [{ className: 'aafc_miami', texto: 'Miami Seahawks', cols: 1 }] },
                 { superior: [{ className: 'nfl_colts', texto: 'Baltimore Colts', cols: 3 }] },
                 { superior: [{ className: 'nfl_colts linea_div', texto: 'Baltimore Colts', cols: 1 }] },
@@ -723,10 +619,10 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'nfl_cleveland top2',
+            className: 'nfl_cleveland top1',
             classNameInf: 'nfl_cleveland',
             etapas: [
-                { superior: [{ className: 'fila2', cols: 15, rows: 2 }] },
+                { superior: [{ className: 'fila1', cols: 15, rows: 2 }] },
                 {
                     superior: [
                         { texto: '★' },
@@ -784,10 +680,10 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'nfl_49ers top1',
+            className: 'nfl_49ers top2',
             classNameInf: 'nfl_49ers',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 15, rows: 2 }] },
+                { superior: [{ className: 'fila2', cols: 15, rows: 2 }] },
                 { superior: [{ texto: 'San Francisco 49ers', cols: 4, rows: 2 }] },
                 {
                     superior: [{
@@ -826,48 +722,48 @@ export function initNflTableData() {
             className: 'nfl_dallas',
             classNameInf: 'nfl_dallas',
             etapas: [
-                { superior: [{ className: 'fila2 prev_liga', cols: 15, rows: 2 }] },
-                { superior: [{ className: 'fila2', cols: 4, rows: 2 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 10, rows: 2 }] },
-                { superior: [{ className: 'top2', texto: 'Dallas Cowboys', cols: 7, rows: 2 }] },
+                { superior: [{ className: 'fila1 prev_liga', cols: 15, rows: 2 }] },
+                { superior: [{ className: 'fila1', cols: 4, rows: 2 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 10, rows: 2 }] },
+                { superior: [{ className: 'top1', texto: 'Dallas Cowboys', cols: 7, rows: 2 }] },
                 {
                     superior: [
-                        { className: 'top2', cols: 4 },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 3 },
+                        { className: 'top1', cols: 4 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 3 },
                     ],
                     inferior: [{ texto: 'Dallas Cowboys', cols: 8 }]
                 },
                 {
                     superior: [
-                        { className: 'top2', cols: 3 },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 3 },
+                        { className: 'top1', cols: 3 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 3 },
                     ],
                     inferior: [{ texto: 'Dallas Cowboys', cols: 7 }]
                 },
                 { superior: [{ className: 'top2', texto: 'Dallas Cowboys', cols: 8, rows: 2 }] },
                 {
                     superior: [
-                        { className: 'top2', cols: 2 },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 1 },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 1 },
+                        { className: 'top1', cols: 2 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 1 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 1 },
                     ],
                     inferior: [{ texto: 'Dallas Cowboys', cols: 7 }]
                 },
-                { veces: 3, superior: [{ className: 'top2', texto: 'Dallas Cowboys', cols: 7, rows: 2 }] },
-                { superior: [{ className: 'top2', texto: 'Dallas Cowboys', cols: 8, rows: 2 }] },
+                { veces: 3, superior: [{ className: 'top1', texto: 'Dallas Cowboys', cols: 7, rows: 2 }] },
+                { superior: [{ className: 'top1', texto: 'Dallas Cowboys', cols: 8, rows: 2 }] },
             ]
         },
         {
-            className: 'nfl_minnesota top1',
+            className: 'nfl_minnesota top2',
             classNameInf: 'nfl_minnesota',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 11, rows: 2 }] },
+                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 11, rows: 2 }] },
                 { superior: [{ texto: 'Minnesota Vikings', cols: 7, rows: 2 }] },
                 {
                     superior: [
@@ -882,20 +778,20 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'nfl_atlanta top2',
+            className: 'nfl_atlanta top1',
             etapas: [
-                { superior: [{ className: 'fila2 prev_liga', cols: 19 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 16 }] },
+                { superior: [{ className: 'fila1 prev_liga', cols: 19 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 16 }] },
                 { veces: 8, superior: [{ texto: 'Atlanta Falcons', cols: 7 }] },
                 { superior: [{ texto: 'Atlanta Falcons', cols: 4 }] },
             ]
         },
         {
-            className: 'nfl_saints top1',
+            className: 'nfl_saints top2',
             classNameInf: 'nfl_saints',
             etapas: [
-                { superior: [{ className: 'fila1 prev_liga', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 17, rows: 2 }] },
+                { superior: [{ className: 'fila2 prev_liga', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 17, rows: 2 }] },
                 { veces: 5, superior: [{ texto: 'New Orleans Saints', cols: 8, rows: 2 }] },
                 // { superior: [{ texto: 'New Orleans Saints', cols: 7, rows: 2 }] },
                 {
@@ -914,39 +810,39 @@ export function initNflTableData() {
             className: 'afl_patriots',
             classNameInf: 'afl_patriots',
             etapas: [
-                { superior: [{ className: 'fila2 prev_liga', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila2 prev_liga linea_div', cols: 1, rows: 2 }] },
-                { superior: [{ className: 'fila2 prev_liga text-right', texto: 'AFL-3', cols: 9, rows: 2 }] },
-                { superior: [{ className: 'top2', texto: 'Boston Patriots', cols: 10, rows: 2 }] },
+                { superior: [{ className: 'fila1 prev_liga', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila1 prev_liga linea_div', cols: 1, rows: 2 }] },
+                { superior: [{ className: 'fila1 prev_liga text-right', texto: 'AFL-3', cols: 9, rows: 2 }] },
+                { superior: [{ className: 'top1', texto: 'Boston Patriots', cols: 10, rows: 2 }] },
                 {
                     superior: [{
-                        className: 'top2 afl_patriots_chgname linea_div',
+                        className: 'top1 afl_patriots_chgname linea_div',
                         texto: 'New England Patriots (Foxboro)',
                         cols: 10, rows: 2
                     }]
                 },
                 {
                     superior: [{
-                        className: 'top2',
+                        className: 'top1',
                         texto: 'New England Patriots (Foxboro)',
                         cols: 10, rows: 2
                     }]
                 },
                 {
                     superior: [{
-                        className: 'top2',
+                        className: 'top1',
                         texto: 'New England Patriots (Foxboro)',
                         cols: 9, rows: 2
                     }]
                 },
                 {
                     superior: [
-                        { className: 'top2', cols: 2 },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 1 },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 2 },
+                        { className: 'top1', cols: 2 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 1 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 2 },
 
                     ],
                     inferior: [{
@@ -956,19 +852,19 @@ export function initNflTableData() {
                 },
                 {
                     superior: [{
-                        className: 'top2',
+                        className: 'top1',
                         texto: 'New England Patriots (Foxboro)',
                         cols: 7, rows: 2
                     }]
                 },
                 {
                     superior: [
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 1 },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 1 },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 3 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 1 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 1 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 3 },
                     ],
                     inferior: [{
                         texto: 'New England Patriots (Foxboro)',
@@ -977,7 +873,7 @@ export function initNflTableData() {
                 },
                 {
                     superior: [{
-                        className: 'top2',
+                        className: 'top1',
                         texto: 'New England Patriots (Foxboro)',
                         cols: 4, rows: 2
                     }]
@@ -985,11 +881,11 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'afl_buffalo top1',
+            className: 'afl_buffalo top2',
             classNameInf: 'afl_buffalo',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 10, rows: 2 }] },
+                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 10, rows: 2 }] },
                 {
                     superior: [
                         { cols: 4 },
@@ -1011,11 +907,11 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'afl_chiefs top2',
+            className: 'afl_chiefs top1',
             className: 'afl_chiefs',
             etapas: [
-                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 10, rows: 2 }] },
+                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 10, rows: 2 }] },
                 {
                     superior: [
                         { className: 'nfl_texans', cols: 2 },
@@ -1055,11 +951,11 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'afl_denver top1',
+            className: 'afl_denver top2',
             classNameInf: 'afl_denver',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 10, rows: 2 }] },
+                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 10, rows: 2 }] },
                 {
                     superior: [{
                         className: 'linea_div',
@@ -1080,7 +976,6 @@ export function initNflTableData() {
                     ]
                 },
                 { veces: 2, superior: [{ texto: 'Denver Broncos', cols: 6, rows: 2 }] },
-                // { superior: [{ texto: 'Denver Broncos', cols: 5, rows: 2 }] },
                 {
                     superior: [
                         { cols: 1 },
@@ -1095,11 +990,11 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'afl_oilers top2',
+            className: 'afl_oilers top1',
             classNameInf: 'afl_oilers',
             etapas: [
-                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 10, rows: 2 }] },
+                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 10, rows: 2 }] },
                 {
                     superior: [
                         { texto: '★' },
@@ -1145,11 +1040,11 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'afl_chargers top1',
+            className: 'afl_chargers top2',
             classNameInf: 'afl_chargers',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 10, rows: 2 }] },
+                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 10, rows: 2 }] },
                 { superior: [{ texto: 'Los Angeles Chargers', cols: 1, rows: 2 }] },
                 {
                     superior: [
@@ -1182,11 +1077,11 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'afl_raiders top2',
+            className: 'afl_raiders top1',
             classNameInf: 'afl_raiders',
             etapas: [
-                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 10, rows: 2 }] },
+                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 10, rows: 2 }] },
                 {
                     superior: [
                         { cols: 7 },
@@ -1240,11 +1135,11 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'afl_jets top1',
+            className: 'afl_jets top2',
             className: 'afl_jets',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 10, rows: 2 }] },
+                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 10, rows: 2 }] },
                 { superior: [{ texto: 'Titans of New York', cols: 3, rows: 2 }] },
                 {
                     superior: [
@@ -1270,11 +1165,11 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'afl_miami top2',
+            className: 'afl_miami top1',
             classNameInf: 'afl_miami',
             etapas: [
-                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 16, rows: 2 }] },
+                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 16, rows: 2 }] },
                 { superior: [{ texto: 'Miami Dolphins', cols: 4, rows: 2 }] },
                 {
                     superior: [
@@ -1294,10 +1189,10 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'afl_bengals top1',
+            className: 'afl_bengals top2',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 19 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 18 }] },
+                { superior: [{ className: 'fila2', cols: 19 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 18 }] },
                 { veces: 6, superior: [{ texto: 'Cincinnati Bengals', cols: 8 }] },
                 { superior: [{ texto: 'Cincinnati Bengals', cols: 10 }] },
             ]
@@ -1306,46 +1201,42 @@ export function initNflTableData() {
             className: 'nfl_seattle',
             classNameInf: 'nfl_seattle',
             etapas: [
-                { superior: [{ className: 'fila2 prev_liga', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila2 prev_liga linea_div', cols: 18, rows: 2 }] },
-                { superior: [{ className: 'fila2 top2', cols: 2, rows: 2 }] },
-                { superior: [{ className: 'fila2 top2 linea_div', cols: 6, rows: 2 }] },
-                { veces: 4, superior: [{ className: 'top2', texto: 'Seattle Seahawks', cols: 7, rows: 2 }] },
-                { superior: [{ className: 'top2', texto: 'Seattle Seahawks', cols: 6, rows: 2 }] },
+                { superior: [{ className: 'fila1 prev_liga', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila1 prev_liga linea_div', cols: 18, rows: 2 }] },
+                { superior: [{ className: 'fila1 top1', cols: 2, rows: 2 }] },
+                { superior: [{ className: 'fila1 top1 linea_div', cols: 6, rows: 2 }] },
+                { veces: 4, superior: [{ className: 'top1', texto: 'Seattle Seahawks', cols: 7, rows: 2 }] },
+                { superior: [{ className: 'top1', texto: 'Seattle Seahawks', cols: 6, rows: 2 }] },
                 {
                     superior: [
-                        { className: 'top2', cols: 3 },
-                        { className: 'top2', texto: '★' },
-                        { className: 'top2', cols: 2 },
+                        { className: 'top1', cols: 3 },
+                        { className: 'top1', texto: '★' },
+                        { className: 'top1', cols: 2 },
                     ],
                     inferior: [{
                         texto: 'Seattle Seahawks',
                         cols: 6
                     }]
                 },
-                { superior: [{ className: 'top2', texto: 'Seattle Seahawks', cols: 6, rows: 2 }] },
+                { superior: [{ className: 'top1', texto: 'Seattle Seahawks', cols: 6, rows: 2 }] },
                 {
                     superior: [
-                        { className: 'top2', cols: 3 },
-                        { className: 'top2', texto: '★' },
+                        { className: 'top1', cols: 3 },
+                        { className: 'top1', texto: '★' },
 
                     ],
-                    inferior: [{
-                        texto: 'Seattle Seahawks',
-                        cols: 6
-                    }]
+                    inferior: [{ texto: 'Seattle Seahawks', cols: 6 }]
                 },
             ]
         },
         {
-            className: 'nfl_tampa top1',
+            className: 'nfl_tampa top2',
             classNameInf: 'nfl_tampa',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 19, rows: 2 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 20, rows: 2 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 6, rows: 2 }] },
+                { superior: [{ className: 'fila2', cols: 19, rows: 2 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 20, rows: 2 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 6, rows: 2 }] },
                 { veces: 5, superior: [{ texto: 'Tampa Bay Buccaneers', cols: 8, rows: 2 }] },
-                // { superior: [{ texto: 'Tampa Bay Buccaneers', cols: 4, rows: 2 }] },
                 {
                     superior: [
                         { cols: 4 },
@@ -1361,11 +1252,11 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'nfl_carolina top2',
+            className: 'nfl_carolina top1',
             etapas: [
-                { superior: [{ className: 'fila2', cols: 19 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 20 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 25 }] },
+                { superior: [{ className: 'fila1', cols: 19 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 20 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 25 }] },
                 { superior: [{ texto: 'Carolina Panthers (Clemson)', cols: 1 }] },
                 {
                     superior: [{
@@ -1379,33 +1270,33 @@ export function initNflTableData() {
             ]
         },
         {
-            className: 'nfl_jax top1',
+            className: 'nfl_jax top2',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 19 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 20 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 25 }] },
+                { superior: [{ className: 'fila2', cols: 19 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 20 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 25 }] },
                 { veces: 3, superior: [{ texto: 'Jacksonville Jaguars', cols: 9 }] },
                 { superior: [{ texto: 'Jacksonville Jaguars', cols: 4 }] },
             ]
         },
         {
-            className: 'nfl_cleveland top2',
+            className: 'nfl_cleveland top1',
             etapas: [
-                { superior: [{ className: 'fila2', cols: 19 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 20 }] },
-                { superior: [{ className: 'fila2 linea_div', cols: 29 }] },
+                { superior: [{ className: 'fila1', cols: 19 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 20 }] },
+                { superior: [{ className: 'fila1 linea_div', cols: 29 }] },
                 { veces: 3, superior: [{ texto: 'Cleveland Browns', cols: 8 }] },
                 { superior: [{ texto: 'Cleveland Browns', cols: 3 }] },
             ]
         },
         {
-            className: 'nfl_houston top1',
+            className: 'nfl_houston top2',
             etapas: [
-                { superior: [{ className: 'fila1', cols: 19 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 20 }] },
-                { superior: [{ className: 'fila1 linea_div', cols: 32 }] },
+                { superior: [{ className: 'fila2', cols: 19 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 20 }] },
+                { superior: [{ className: 'fila2 linea_div', cols: 32 }] },
                 { veces: 3, superior: [{ texto: 'Houston Texans', cols: 8 }] },
-                // { superior: [{ texto: 'Jacksonville Jaguars', cols: 4 }] },
+                // { superior: [{ texto: 'Houston Texans', cols: 4 }] },
             ]
         },
     ])
