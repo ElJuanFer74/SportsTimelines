@@ -1,6 +1,6 @@
 /* Tablas */
-.cont-tabla-nba {
-    height: 64vh;
+.cont-tabla-lmx {
+    height: 72vh;
 }
 
 /* Colores */
@@ -160,7 +160,7 @@
 }
 
 .lmx_chivas {
-    background-color: white;
+    background-color: beige;
     color: red
 }
 
@@ -187,8 +187,12 @@
     border-left: white 0.1em dashed;
 }
 
+.lmx_leon_top {
+    border-top: green 0.3em solid;
+}
+
 .lmx_puebla {
-    background-color: snow;
+    background-color: beige;
     color: cornflowerblue;
 }
 
@@ -205,4 +209,39 @@
 .lmx_tampico {
     background-color: paleturquoise;
     color: black;
+}
+
+.lmx_zacatepec {
+    background-color: forestgreen;
+    color: gold;
+}
+
+.lmx_piedad {
+    background-color: indigo;
+    color: aquamarine;
+}
+
+.lmx_toluca {
+    background-color: crimson;
+    color: lawngreen;
+}
+
+.lmx_irapuato {
+    background-color: red;
+    color: mediumblue;
+}
+
+.lmx_cuautla {
+    background-color: tan;
+    color: palegoldenrod;
+}
+
+.lmx_zamora {
+    background-color: olive;
+    color: darksalmon;
+}
+
+.lmx_morelia {
+    background-color: yellow;
+    color: tomato;
 }
