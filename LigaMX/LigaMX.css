@@ -1,6 +1,6 @@
 /* Tablas */
 .cont-tabla-lmx {
-    height: 72vh;
+    height: 70vh;
 }
 
 /* Colores */
@@ -244,4 +244,28 @@
 .lmx_morelia {
     background-color: yellow;
     color: tomato;
+}
+
+.lmx_celaya {
+    background-color: lightblue;
+    color: smoke;
+}
+
+.lmx_nacgdl {
+    background-color: seagreen;
+    color: lightcyan;
+}
+
+.lmx_unam {
+    background-color: midnightblue;
+    color: peru;
+}
+
+.lmx_cruzazul {
+    background-color: blue;
+    color: white;
+}
+
+.lmx_cruzazul_changename {
+    border-right: white 0.1em dashed;
 }
