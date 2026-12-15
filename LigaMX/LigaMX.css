@@ -253,7 +253,7 @@
 
 .lmx_nacgdl {
     background-color: seagreen;
-    color: lightcyan;
+    color: cyan;
 }
 
 .lmx_unam {
@@ -268,4 +268,39 @@
 
 .lmx_cruzazul_changename {
     border-right: white 0.1em dashed;
+}
+
+.lmx_madero {
+    background-color: black;
+    color: #ffff33
+}
+
+.lmx_jabatos {
+    background-color: limegreen;
+    color: blue
+}
+
+.lmx_pachuca {
+    background-color: darkslateblue;
+    color: khaki
+}
+
+.lmx_tigres {
+    background-color: yellow;
+    color: blue
+}
+
+.lmx_udec {
+    background-color: steelblue;
+    color: tan
+}
+
+.lmx_laguna {
+    background-color: darkmagenta;
+    color: powderblue
+}
+
+.lmx_torreon {
+    color: darkmagenta;
+    background-color: powderblue
 }
