@@ -6,6 +6,7 @@
 	],
 	"settings": {
 		"workbench.iconTheme": "vscode-icons",
-		"breadcrumbs.icons": false
+		"breadcrumbs.icons": false,
+		"workbench.colorTheme": "Dark Green Jungle"
 	}
 }

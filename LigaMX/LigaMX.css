@@ -174,7 +174,7 @@
     color: white;
 }
 
-.lmx_oro_changename {
+.lmx_oro_chgname {
     border-left: white 0.1em dashed;
 }
 
@@ -267,7 +267,7 @@
 }
 
 .lmx_cruzazul_changename {
-    border-right: white 0.1em dashed;
+    border-left: white 0.1em dashed;
 }
 
 .lmx_madero {
@@ -303,4 +303,77 @@
 .lmx_torreon {
     color: darkmagenta;
     background-color: powderblue
+}
+
+.lmx_slp {
+    background-color: cyan;
+    color: orange
+}
+
+.lmx_atlesp {
+    background-color: black;
+    color: white
+}
+
+.lmx_potosino {
+    background-color: skyblue;
+    color: yellow
+}
+
+.lmx_tecos {
+    background-color: red;
+    color: yellow
+}
+
+.lmx_tecos_changename {
+    border-right: yellow 0.1em dashed;
+}
+
+.lmx_coyotes {
+    background-color: palegoldenrod;
+    color: maroon
+}
+
+.lmx_udg {
+    background-color: gold;
+    color: black
+}
+
+.lmx_queretaro {
+    background-color: royalblue;
+    color: black;
+}
+
+.lmx_qro_changename {
+    border-left: black 0.1em dashed;
+}
+
+.lmx_tammad {
+    background-color: lightslategray;
+    color: turquoise;
+}
+
+.lmx_oaxtepec {
+    background-color: yellowgreen;
+    color: seagreen;
+}
+
+.lmx_angeles {
+    background-color: #75393b;
+    color: #f4f2fd;
+}
+
+.lmx_cobras {
+    background-color: olivedrab;
+    color: coral;
+}
+
+.lmx_uat {
+    background-color: darkorange;
+    color: blue;
+}
+
+.lmx_santos {
+    color: ivory;
+    background-color: limegreen;
 }
